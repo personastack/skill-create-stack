@@ -14,3 +14,7 @@ Before significant cross-repository feature work, use the main `agent-root` work
 If you started with only this repository, prepare the main workspace and all peer checkouts before cross-repository discovery or implementation. Verify each path resolves to its own Git root and expected `origin` remote. The structure guide gives the clone URL and destination for every repository.
 
 Fetch `origin` separately in every repository the task will inspect or change. Fetching `agent-root` does not fetch this repository or its peers. Inspect local changes before fetching and preserve them; do not merge or overwrite changes automatically.
+
+## Test Skill Routing
+
+- Use `development-patterns:practical-testing` when writing or modifying tests. Also use it when reviewing, consolidating, or removing tests or changing test gates. If the installed skill is unavailable, read `~/git/development-patterns/skills/practical-testing/SKILL.md`. Apply it alongside the root Fast Go Contract Coverage requirements.
